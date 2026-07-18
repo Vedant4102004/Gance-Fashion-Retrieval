@@ -1,0 +1,20 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Local Vector Database & Downloaded Models
+chroma_db/
+.chrona/
+huggingface_cache/
+.cache/
+
+data/raw_images/*
+!data/raw_images/.gitkeep

@@ -1,0 +1,6 @@
+torch
+transformers
+chromadb
+pillow
+numpy
+fashion-clip
