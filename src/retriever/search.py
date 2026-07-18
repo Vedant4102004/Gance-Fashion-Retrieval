@@ -6,7 +6,7 @@ from src.retriever.reranker import CrossEncoderReRanker
 
 class HybridFashionRetriever:
     def __init__(self):
-        # Initializing ML modules
+        # Initialize ML modules
         self.extractor = FeatureExtractor()
         self.reranker = CrossEncoderReRanker()
         
@@ -15,7 +15,6 @@ class HybridFashionRetriever:
         try:
             self.collection = self.chroma_client.get_collection(name="fashion_collection")
         except Exception:
-        
             collections = self.chroma_client.list_collections()
             if collections:
                 self.collection = collections[0]
